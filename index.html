@@ -3,17 +3,16 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Шмяк — веб-плакат</title>
+    <title>Шмяк-веб-плакат</title>
     <link href="styles/style.css" rel="stylesheet">
   </head>
   <body>
 
     <main class="poster" aria-labelledby="poster-title">
-      <!-- Имена классов в комментариях можно найти в SVG-сценах и в styles/content.css. -->
-
-      <!-- 1. Бегущая строка с логотипами -->
+  
+      <!-- 1. Бегущая строка с лого -->
       <header class="section" id="logos" aria-label="Шмяк. Бегущая строка">
-        <!-- Состав сцены. Дорожка .logo-track, внутри шесть отдельных .logo. Каждый логотип — свой SVG. -->
+        
         <h1 class="visually-hidden" id="poster-title">Шмяк</h1>
         <div class="layer logo-track" aria-hidden="true">
           <div class="item logos-1 logo"><img src="img/logos-1.svg" alt=""></div>
@@ -27,121 +26,184 @@
 
       <!-- 2. Длинный Шмяк -->
       <section class="section" id="long" aria-label="Длинный Шмяк проглатывает куриную ножку, бокал и яблоко">
-        <!-- Состав сцены. В SVG лежат туловище и пасть, падающие предметы .long-fall и утолщения .swallow. -->
+       
         <div class="scene">
-          <object data="img/long-shmyak.svg" type="image/svg+xml" aria-label="Длинный Шмяк проглатывает куриную ножку, бокал и яблоко"></object>
+          <object 
+          data="img/long-shmyak.svg" 
+          type="image/svg+xml" 
+          aria-label="Длинный Шмяк проглатывает куриную ножку, бокал и яблоко">
+        </object>
         </div>
       </section>
 
       <!-- 3. Коробки -->
-      <section class="section" id="boxes" aria-label="Наведите на коробку, чтобы появился Шмяк">
-        <!-- Состав сцены. В SVG три группы .box. У каждой задняя стенка, синий Шмяк .box-friend и передний клапан. Группа .box-art качается целиком. -->
+      <section class="section" id="boxes" aria-label="Навести на коробку, чтобы появился Шмяк">
+        
         <div class="scene">
-          <object data="img/shmyak-boxes.svg" type="image/svg+xml" aria-label="Наведите на коробку, чтобы появился Шмяк"></object>
+          <object 
+          data="img/shmyak-boxes.svg" 
+          type="image/svg+xml" 
+          aria-label="Навести на коробку, чтобы появился Шмяк">
+        </object>
         </div>
       </section>
 
       <!-- 4. Четыре пары глаз -->
       <section class="section" id="eyes" aria-label="Четыре пары глаз смотрят друг на друга">
-        <!-- Состав сцены. Светлые формы глаз и чёрные зрачки .look-pupil. Маски удерживают зрачки внутри глаз. -->
+        
         <div class="scene">
-          <object data="img/looking-eyes.svg" type="image/svg+xml" aria-label="Четыре пары глаз смотрят друг на друга"></object>
+          <object 
+          data="img/looking-eyes.svg" 
+          type="image/svg+xml" 
+          aria-label="Четыре пары глаз смотрят друг на друга">
+        </object>
         </div>
       </section>
 
       <!-- 5а. Чёрная дыра. Вход -->
       <section class="section" id="portal-in" aria-label="Предметы падают в чёрную дыру">
-        <!-- Состав сцены. Чёрный овал, синие предметы .portal-object и маска, которая скрывает предметы у края. -->
+       
         <div class="scene">
-          <object data="img/portal-in.svg" type="image/svg+xml" aria-label="Предметы падают в чёрную дыру"></object>
+          <object 
+          data="img/portal-in.svg" 
+          type="image/svg+xml" 
+          aria-label="Предметы падают в чёрную дыру">
+        </object>
         </div>
       </section>
 
       <!-- 5б. Чёрная дыра. Выход -->
       <section class="section" id="portal-out" aria-label="Предметы вылетают из чёрной дыры">
-        <!-- Состав сцены. Чёрный овал, светлые предметы .portal-object и маска, которая открывает их при падении. -->
+       
         <div class="scene">
-          <object data="img/portal-out.svg" type="image/svg+xml" aria-label="Предметы вылетают из чёрной дыры"></object>
+          <object 
+          data="img/portal-out.svg" 
+          type="image/svg+xml" 
+          aria-label="Предметы выпадают из чёрной дыры">
+        </object>
         </div>
       </section>
 
       <!-- 6. Шмяк и капли -->
       <section class="section" id="drops" aria-label="Три капли увеличивают Шмяка">
-        <!-- Состав сцены. Три .drop, тело .drop-friend, зрачки .drop-pupil и финальный слой .drop-full. -->
+        
         <div class="scene">
-          <object data="img/growing-shmyak.svg" type="image/svg+xml" aria-label="Три капли увеличивают Шмяка"></object>
+          <object 
+          data="img/growing-shmyak.svg" 
+          type="image/svg+xml" 
+          aria-label="Три капли увеличивают Шмяка">
+        </object>
         </div>
       </section>
 
       <!-- 7. Бегущая строка со слоганом -->
       <section class="section" id="slogan" aria-label="Шмякни свой хлам">
-        <!-- Состав сцены. Дорожка .slogan-track состоит из повторов фразы. Каждое слово .slogan-word выделяется отдельно. -->
+        
         <div class="scene">
-          <object data="img/slogan.svg" type="image/svg+xml" aria-label="Шмякни свой хлам"></object>
+          <object 
+          data="img/slogan.svg" 
+          type="image/svg+xml" 
+          aria-label="Шмякни свой хлам">
+        </object>
         </div>
       </section>
 
       <!-- 8. Меню и полёт предметов -->
       <section class="section" id="feeding" aria-label="Меню Шмяка и полёт предметов">
-        <!-- Состав сцены. В одном SVG две панели: слева летящие .flight-item и челюсти .jaw, справа предметы .menu-item. Общий файл держит их на одной шкале времени. -->
+        
         <div class="scene">
-          <object data="img/feeding-and-menu.svg" type="image/svg+xml" aria-label="Меню Шмяка и полёт предметов"></object>
+          <object 
+          data="img/feeding-and-menu.svg" 
+          type="image/svg+xml" 
+          aria-label="Меню Шмяка и полёт предметов">
+        </object>
         </div>
       </section>
 
-      <!-- 9. Толпа -->
+      <!-- 9. Толпа шмяков -->
       <section class="section" id="crowd" aria-label="Наведите на Шмяка, чтобы он вырос и стал синим">
-        <!-- Состав сцены. Каждый .crowd-friend состоит из тела .crowd-body и глаз. Наведение меняет тело и масштаб всей группы. -->
+        
         <div class="scene">
-          <object data="img/shmyak-crowd.svg" type="image/svg+xml" aria-label="Наведите на Шмяка, чтобы он вырос и стал синим"></object>
+          <object 
+          data="img/shmyak-crowd.svg" 
+          type="image/svg+xml" 
+          aria-label="Навести на Шмяка, чтобы он вырос и стал синим">
+        </object>
         </div>
       </section>
 
-      <!-- 10. Шмяк дома -->
+      <!-- 10. Шмяк дома это -->
       <section class="section" id="home" aria-label="Шмяк дома — это уют, комфорт, свобода, чистота, порядок и лёгкость">
-        <!-- Состав сцены. Рамка, стопка .home-stack с шестью плашками и неподвижная плашка заголовка. -->
+        
         <div class="item home-7"><img src="img/home-7.svg" alt=""></div>
         <div class="layer">
           <div class="layer home-stack">
             <!-- Плашка «уют» -->
-            <div class="item home-8 home-block home-block-1"><img src="img/home-8.svg" alt=""></div>
+            <div class="item home-8 home-block home-block-1">
+            <img src="img/home-8.svg" alt=""></div>
+
             <!-- Плашка «комфорт» -->
-            <div class="item home-9 home-block home-block-2"><img src="img/home-9.svg" alt=""></div>
+            <div class="item home-9 home-block home-block-2">
+            <img src="img/home-9.svg" alt=""></div>
+
             <!-- Плашка «свобода» -->
-            <div class="item home-10 home-block home-block-3"><img src="img/home-10.svg" alt=""></div>
+            <div class="item home-10 home-block home-block-3">
+            <img src="img/home-10.svg" alt=""></div>
+
             <!-- Плашка «чистота» -->
-            <div class="item home-11 home-block home-block-4"><img src="img/home-11.svg" alt=""></div>
+            <div class="item home-11 home-block home-block-4">
+            <img src="img/home-11.svg" alt=""></div>
+
             <!-- Плашка «порядок» -->
-            <div class="item home-12 home-block home-block-5"><img src="img/home-12.svg" alt=""></div>
+            <div class="item home-12 home-block home-block-5">
+            <img src="img/home-12.svg" alt=""></div>
+
             <!-- Плашка «лёгкость» -->
-            <div class="item home-13 home-block home-block-6"><img src="img/home-13.svg" alt=""></div>
+            <div class="item home-13 home-block home-block-6">
+            <img src="img/home-13.svg" alt=""></div>
+
           </div>
         </div>
-        <div class="item home-14"><img src="img/home-14.svg" alt=""></div>
-        <div class="item home-15"><img src="img/home-15.svg" alt="Шмяк дома — это…"></div>
+        <div class="item home-14">
+        <img src="img/home-14.svg" alt=""></div>
+        <div class="item home-15">
+        <img src="img/home-15.svg" alt="Шмяк дома — это…"></div>
       </section>
 
       <!-- 11. Покормил Шмяка? -->
       <section class="section" id="question" aria-label="Покормил Шмяка?">
-        <!-- Состав сцены. Повторяющиеся надписи на .question-track и неподвижная рамка. -->
-        <div class="item question-16 question-track"><img src="img/question-16.svg" alt="Покормил Шмяка?"></div>
-        <div class="item question-17"><img src="img/question-17.svg" alt=""></div>
+        
+        <div class="item question-16 question-track">
+        <img src="img/question-16.svg" alt="Покормил Шмяка?"></div>
+
+        <div class="item question-17">
+        <img src="img/question-17.svg" alt=""></div>
       </section>
 
       <!-- 12. Шмяки выглядывают из-за краёв -->
       <section class="section" id="peek" aria-label="Слева, снизу, справа, сверху, затем все вместе">
-        <!-- Состав сцены. Четыре SVG-рисунка. Направление каждого видно в классе: peek-left, peek-bottom, peek-right, peek-top. -->
-        <div class="item peek-18 peek-left"><img src="img/peek-18.svg" alt=""></div>
-        <div class="item peek-19 peek-bottom"><img src="img/peek-19.svg" alt=""></div>
-        <div class="item peek-20 peek-right"><img src="img/peek-20.svg" alt=""></div>
+        
+        <div class="item peek-18 peek-left">
+          <img src="img/peek-18.svg" alt=""></div>
+
+        <div class="item peek-19 peek-bottom">
+          <img src="img/peek-19.svg" alt=""></div>
+
+        <div class="item peek-20 peek-right">
+          <img src="img/peek-20.svg" alt=""></div>
         <div class="item peek-21 peek-top"><img src="img/peek-21.svg" alt=""></div>
+
       </section>
 
       <!-- 13. Подписи -->
       <footer class="section" id="credits" aria-label="Студент Григорян София. Группа Б26Д310. Куратор Цветников Николай.">
-        <!-- Состав сцены. В SVG три отдельные подписи .credit: студент, группа и куратор. -->
+        
         <div class="scene">
-          <object data="img/credits.svg" type="image/svg+xml" aria-label="Студент Григорян София. Группа Б26Д310. Куратор Цветников Николай."></object>
+          <object 
+          data="img/credits.svg" 
+          type="image/svg+xml" 
+          aria-label="Студент Григорян София. Группа Б26Д310. Куратор Цветников Николай.">
+        </object>
         </div>
       </footer>
 
