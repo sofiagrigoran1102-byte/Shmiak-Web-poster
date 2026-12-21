@@ -1,0 +1,65 @@
+/* Планшет. Расстановка панелей из iPad Pro 11.svg. */
+@media (max-width: 1279px) {
+  .poster { aspect-ratio: 1194 / 2839.07; }
+  .poster #logos { left: 1.38861%; top: 0.58399%; width: 97.29146%; height: 3.88434%; }
+  .poster #long { left: 1.38861%; top: 5.05257%; width: 72.50000%; height: 17.87381%; }
+  .poster #boxes { left: 74.86114%; top: 5.05257%; width: 23.40276%; height: 17.87381%; }
+  .poster #eyes { left: 1.38861%; top: 23.51048%; width: 97.29146%; height: 4.29630%; }
+  .poster #portal-in { left: 1.38861%; top: 28.38782%; width: 21.59724%; height: 16.15068%; }
+  .poster #portal-out { left: 24.37513%; top: 28.38782%; width: 21.80553%; height: 16.15068%; }
+  .poster #drops { left: 47.56943%; top: 28.38782%; width: 51.11114%; height: 16.15068%; }
+  .poster #slogan { left: 1.38861%; top: 45.12252%; width: 97.29146%; height: 3.73830%; }
+  .poster #feeding { left: 1.38861%; top: 49.4451%; width: 97.29188%; height: 11.9159%; }
+  .poster #crowd { left: 1.38861%; top: 61.94493%; width: 97.29146%; height: 13.98948%; }
+  .poster #home { left: 1.38861%; top: 76.51872%; width: 20.41667%; height: 17.90301%; }
+  .poster #question { left: 23.16566%; top: 76.51872%; width: 25.27781%; height: 17.90301%; }
+  .poster #peek { left: 49.86097%; top: 76.51872%; width: 48.81943%; height: 17.90301%; }
+  .poster #credits { left: 1.38861%; top: 95.00576%; width: 97.29146%; height: 4.41004%; }
+}
+
+/* Телефон. Коробки в ряд, капли и выглядывающие Шмяки — на всю ширину. */
+@media (max-width: 650px) {
+  .poster { aspect-ratio: 393 / 2125; }
+  .poster #logos { left: 2.04555%; top: 0.37831%; width: 96.13639%; height: 1.89144%; }
+  .poster #long { left: 2.04555%; top: 2.64805%; width: 96.13639%; height: 10.42249%; }
+  .poster #boxes { left: 2.04555%; top: 13.45026%; width: 96.13639%; height: 5.33807%; }
+  .poster #eyes { left: 2.04555%; top: 19.16664%; width: 96.13639%; height: 1.84941%; }
+  .poster #portal-in { left: 2.04555%; top: 21.35953%; width: 46.82163%; height: 15.39736%; }
+  .poster #portal-out { left: 50.91247%; top: 21.36019%; width: 47.26921%; height: 15.39595%; }
+  .poster #drops { left: 2.04555%; top: 37.13520%; width: 96.13639%; height: 13.35882%; }
+  .poster #slogan { left: 2.04555%; top: 50.85882%; width: 96.13639%; height: 2.26974%; }
+  .poster #feeding { left: 1.81807%; top: 53.4932%; width: 96.36387%; height: 5.16913%; }
+  .poster #crowd { left: 1.81807%; top: 58.92894%; width: 96.13639%; height: 6.07882%; }
+  .poster #home { left: 1.81807%; top: 65.38635%; width: 41.71323%; height: 16.08494%; }
+  .poster #question { left: 46.30941%; top: 65.38635%; width: 51.64478%; height: 16.08494%; }
+  .poster #peek { left: 1.81807%; top: 81.85412%; width: 96.13639%; height: 15.46781%; }
+  .poster #credits { left: 1.81807%; top: 97.70024%; width: 96.13639%; height: 1.91628%; }
+
+  /* Учитываем высоту и ширину увеличившихся панелей. */
+  .poster #home { --motion-scale: 2.043; }
+  .poster #question { --motion-scale: 2.043; }
+  .poster #peek { --motion-scale: 1.969; }
+}
+
+/* Системная настройка «Уменьшить движение» для страницы и отдельных SVG. */
+@media (prefers-reduced-motion: reduce) {
+  .poster *,
+  .svg-scene * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .peek-top,
+  .svg-scene .long-fall,
+  .svg-scene .swallow,
+  .svg-scene .drop,
+  .svg-scene .drop-full,
+  .svg-scene .portal-object {
+    display: none;
+  }
+
+  .svg-scene .menu-item:first-child {
+    visibility: visible;
+    transform: translate(1238px, 1870px);
+  }
+}

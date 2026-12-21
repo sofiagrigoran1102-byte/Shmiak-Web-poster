@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="../styles/content.css"?>
+<?xml-stylesheet type="text/css" href="../styles/adaptive.css"?>
+<svg class="svg-scene" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="1078 173 337 612" preserveAspectRatio="xMinYMin meet" role="group" aria-label="Наведите на коробку, чтобы появился Шмяк">
+  <defs>
+    <g id="box-back">
+      <path d="M1332.69 468.41L1291.37 468.41L1301.81 483.298L1357.08 487.604L1332.69 468.41Z" fill="#FFEFB0" />
+      <mask id="stroke30_463_19078" fill="white">
+        <path d="M1332.69 468.41L1291.37 468.41L1301.81 483.298L1357.08 487.604L1332.69 468.41Z" />
+      </mask>
+      <path d="M1332.69 468.41L1291.37 468.41L1301.81 483.298L1357.08 487.604L1332.69 468.41Z" stroke-width="6" stroke="black" mask="url(#stroke30_463_19078)" />
+      <path d="M1281.6 445.851L1141.91 446.422L1186.16 468.903L1332.88 468.591L1281.6 445.851Z" fill="#FFEFB0" />
+      <mask id="stroke31_463_19078" fill="white">
+        <path d="M1281.6 445.851L1141.91 446.422L1186.16 468.903L1332.88 468.591L1281.6 445.851Z" />
+      </mask>
+      <path d="M1281.6 445.851L1141.91 446.422L1186.16 468.903L1332.88 468.591L1281.6 445.851Z" stroke-width="6" stroke="black" mask="url(#stroke31_463_19078)" />
+    </g>
+    <g id="box-front">
+      <path d="M1143.93 440.642L1149.5 444.132L1143.92 453.051L1138.34 449.562L1143.93 440.642Z" fill="black" stroke="black" />
+      <rect width="139.469" height="99.7901" transform="matrix(-0.999989 0.00466201 0.00435091 0.999991 1328.81 469.016)" fill="#FFEFB0" />
+      <path d="M1330.31 467.509L1330.3 466.009L1331.8 466.002L1331.81 467.502L1330.31 467.509ZM1187.84 468.173L1186.34 468.18L1186.33 466.68L1187.83 466.673L1187.84 468.173ZM1188.29 570.962L1188.29 572.462L1186.79 572.469L1186.79 570.969L1188.29 570.962ZM1330.76 570.298L1332.26 570.291L1332.26 571.791L1330.76 571.798L1330.76 570.298ZM1330.31 467.509L1330.31 469.009L1187.85 469.673L1187.84 468.173L1187.83 466.673L1330.3 466.009L1330.31 467.509ZM1187.84 468.173L1189.34 468.166L1189.79 570.955L1188.29 570.962L1186.79 570.969L1186.34 468.18L1187.84 468.173ZM1188.29 570.962L1188.28 569.462L1330.75 568.798L1330.76 570.298L1330.76 571.798L1188.29 572.462L1188.29 570.962ZM1330.76 570.298L1329.26 570.305L1328.81 467.516L1330.31 467.509L1331.81 467.502L1332.26 570.291L1330.76 570.298Z" fill="black" />
+      <path d="M1189.66 469.68L1148.64 446.434L1147.74 543.716L1189.66 572.089L1189.66 469.68Z" fill="#FFEFB0" />
+      <mask id="stroke38_463_19078" fill="white">
+        <path d="M1189.66 469.68L1148.64 446.434L1147.74 543.716L1189.66 572.089L1189.66 469.68Z" />
+      </mask>
+      <path d="M1189.66 469.68L1148.64 446.434L1147.74 543.716L1189.66 572.089L1189.66 469.68Z" stroke-width="6" stroke="black" mask="url(#stroke38_463_19078)" />
+      <path d="M1148.71 446.464L1190.23 467.713L1165.49 513.262L1128.73 478.04L1148.71 446.464Z" fill="#FFEFB0" />
+      <mask id="stroke39_463_19078" fill="white">
+        <path d="M1148.71 446.464L1190.23 467.713L1165.49 513.262L1128.73 478.04L1148.71 446.464Z" />
+      </mask>
+      <path d="M1148.71 446.464L1190.23 467.713L1165.49 513.262L1128.73 478.04L1148.71 446.464Z" stroke-width="6" stroke="black" mask="url(#stroke39_463_19078)" />
+      <path d="M1331.77 466.016L1187.76 466.015L1200.64 511.758L1352.65 511.758L1331.77 466.016Z" fill="#FFEFB0" />
+      <mask id="stroke40_463_19078" fill="white">
+        <path d="M1331.77 466.016L1187.76 466.015L1200.64 511.758L1352.65 511.758L1331.77 466.016Z" />
+      </mask>
+      <path d="M1331.77 466.016L1187.76 466.015L1200.64 511.758L1352.65 511.758L1331.77 466.016Z" stroke-width="6" stroke="black" mask="url(#stroke40_463_19078)" />
+    </g>
+    <g id="box-friend">
+      <use href="#stroke32_463_19078" fill="#005CF9" />
+      <mask id="stroke33_463_19078" fill="white">
+        <use href="#stroke32_463_19078" />
+      </mask>
+      <path d="M1297.09 465.223C1297.09 501.84 1274.29 547.159 1235.25 544.72C1196.21 542.281 1177.04 492.567 1177.04 465.223C1177.04 415.508 1203.1 385.727 1235.25 385.727C1267.39 385.727 1297.09 412.534 1297.09 465.223Z" stroke-width="1.66358" stroke="black" mask="url(#stroke33_463_19078)" />
+      <ellipse cx="1250.18" cy="423.183" rx="10.6282" ry="9.88255" fill="#FFEFB0" />
+      <mask id="stroke34_463_19078" fill="white">
+        <path d="M1260.8 423.183C1260.8 428.641 1256.04 433.066 1250.18 433.066C1244.31 433.066 1239.55 428.641 1239.55 423.183C1239.55 417.725 1244.31 413.301 1250.18 413.301C1256.04 413.301 1260.8 417.725 1260.8 423.183Z" />
+      </mask>
+      <ellipse cx="1250.18" cy="423.183" rx="10.6282" ry="9.88255" stroke-width="0.28078" stroke="black" mask="url(#stroke34_463_19078)" />
+      <ellipse cx="1223.96" cy="423.183" rx="10.6282" ry="9.88255" fill="#FFEFB0" />
+      <mask id="stroke35_463_19078" fill="white">
+        <path d="M1234.59 423.183C1234.59 428.641 1229.83 433.066 1223.96 433.066C1218.09 433.066 1213.33 428.641 1213.33 423.183C1213.33 417.725 1218.09 413.301 1223.96 413.301C1229.83 413.301 1234.59 417.725 1234.59 423.183Z" />
+      </mask>
+      <ellipse cx="1223.96" cy="423.183" rx="10.6282" ry="9.88255" stroke-width="0.28078" stroke="black" mask="url(#stroke35_463_19078)" />
+      <ellipse cx="1250.17" cy="425.007" rx="7.03831" ry="8.76506" fill="black" />
+      <mask id="stroke36_463_19078" fill="white">
+        <path d="M1243.14 425.007C1243.14 429.848 1246.29 433.772 1250.17 433.772C1254.06 433.772 1257.21 429.848 1257.21 425.007C1257.21 420.166 1254.06 416.242 1250.17 416.242C1246.29 416.242 1243.14 420.166 1243.14 425.007Z" />
+      </mask>
+      <ellipse cx="1250.17" cy="425.007" rx="7.03831" ry="8.76506" stroke-width="0.28078" stroke="black" mask="url(#stroke36_463_19078)" />
+      <ellipse cx="1225.27" cy="425.007" rx="7.03831" ry="8.76506" fill="black" />
+      <mask id="stroke37_463_19078" fill="white">
+        <path d="M1218.23 425.007C1218.23 429.848 1221.38 433.772 1225.27 433.772C1229.16 433.772 1232.31 429.848 1232.31 425.007C1232.31 420.166 1229.16 416.242 1225.27 416.242C1221.38 416.242 1218.23 420.166 1218.23 425.007Z" />
+      </mask>
+      <ellipse cx="1225.27" cy="425.007" rx="7.03831" ry="8.76506" stroke-width="0.28078" stroke="black" mask="url(#stroke37_463_19078)" />
+    </g>
+    <clipPath id="box-window">
+      <rect x="1120" y="367" width="245" height="104" />
+    </clipPath>
+    <clipPath id="boxes-clip">
+      <rect x="1078" y="173" width="337" height="612" />
+    </clipPath>
+    <path id="stroke32_463_19078" d="M1297.09 465.223C1297.09 501.84 1274.29 547.159 1235.25 544.72C1196.21 542.281 1177.04 492.567 1177.04 465.223C1177.04 415.508 1203.1 385.727 1235.25 385.727C1267.39 385.727 1297.09 412.534 1297.09 465.223Z" />
+  </defs>
+  <style>
+    /* Узкая панель вмещает три исходные коробки в один ряд. */
+    @media (min-aspect-ratio: 2 / 1) {
+      #box-artwork { transform: translate(1078px, 173px) scale(2.28) translate(-1078px, -173px); }
+      #box-artwork &gt; g { clip-path: none; }
+      .box:nth-of-type(1) { transform: translate(0, -184px); }
+      .box:nth-of-type(2) { transform: translate(300px, -184px); }
+      .box:nth-of-type(3) { transform: translate(599px, -184px); }
+    }
+  </style>
+  <g id="box-artwork">
+    <g aria-label="Наведите на коробку, чтобы появился Шмяк" clip-path="url(#boxes-clip)">
+      <rect x="1078" y="173" width="337" height="612" fill="black" />
+      <g transform="translate(0 -195.328)" class="box" tabindex="0" role="img" aria-label="Коробка 1">
+        <g class="box-art">
+          <use href="#box-back" />
+          <g clip-path="url(#box-window)">
+            <g class="box-friend">
+              <use href="#box-friend" />
+            </g>
+          </g>
+          <use href="#box-front" />
+        </g>
+        <rect x="1120" y="380" width="245" height="194" fill="transparent" />
+      </g>
+      <g transform="translate(0 0)" class="box" tabindex="0" role="img" aria-label="Коробка 2">
+        <g class="box-art">
+          <use href="#box-back" />
+          <g clip-path="url(#box-window)">
+            <g class="box-friend">
+              <use href="#box-friend" />
+            </g>
+          </g>
+          <use href="#box-front" />
+        </g>
+        <rect x="1120" y="380" width="245" height="194" fill="transparent" />
+      </g>
+      <g transform="translate(0 195.328)" class="box" tabindex="0" role="img" aria-label="Коробка 3">
+        <g class="box-art">
+          <use href="#box-back" />
+          <g clip-path="url(#box-window)">
+            <g class="box-friend">
+              <use href="#box-friend" />
+            </g>
+          </g>
+          <use href="#box-front" />
+        </g>
+        <rect x="1120" y="380" width="245" height="194" fill="transparent" />
+      </g>
+    </g>
+  </g>
+</svg>

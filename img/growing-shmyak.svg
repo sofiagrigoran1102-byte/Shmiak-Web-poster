@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="../styles/content.css"?>
+<?xml-stylesheet type="text/css" href="../styles/adaptive.css"?>
+<svg class="svg-scene" xmlns="http://www.w3.org/2000/svg" fill="none" role="group" aria-label="Три капли увеличивают Шмяка" viewBox="685 972 736 553">
+  <defs>
+    <clipPath id="drop-eye-1">
+      <ellipse cx="31.7628" cy="29.5617" rx="31.7628" ry="29.5617" transform="matrix(0.999829 0.0184621 -0.0213148 0.999773 949.146 1279.5)" fill="#FFEFB0" />
+    </clipPath>
+    <clipPath id="drop-eye-2">
+      <ellipse cx="31.7628" cy="29.5617" rx="31.7628" ry="29.5617" transform="matrix(0.999829 0.0184621 -0.0213148 0.999773 1034.08 1281.07)" fill="#FFEFB0" />
+    </clipPath>
+    <g id="drop-rings">
+      <g transform="translate(-2792.66 -422.75)">
+        <ellipse cx="31.5902" cy="29.5616" rx="31.5902" ry="29.5616" transform="matrix(0.999828 0.0185629 -0.0211991 0.999775 3790.41 1595.07)" fill="#FFEFB0" />
+        <ellipse cx="31.5902" cy="29.5616" rx="31.5902" ry="29.5616" transform="matrix(0.999828 0.0185629 -0.0211991 0.999775 3874.88 1596.64)" fill="#FFEFB0" />
+        <ellipse cx="27.0488" cy="24.8366" rx="27.0488" ry="24.8366" transform="matrix(0.999828 0.0185629 -0.0211991 0.999775 3879.31 1601.44)" fill="black" />
+        <ellipse cx="27.0488" cy="24.8366" rx="27.0488" ry="24.8366" transform="matrix(0.999828 0.0185629 -0.0211991 0.999775 3794.85 1599.88)" fill="black" />
+      </g>
+    </g>
+    <clipPath id="drops-clip">
+      <rect x="685" y="972" width="736" height="553" />
+    </clipPath>
+  </defs>
+  <g aria-label="Три капли увеличивают Шмяка" clip-path="url(#drops-clip)">
+    <rect x="685" y="972" width="736" height="553" fill="#ffefb0" />
+    <g class="drop-friend">
+      <path d="M1254.37 1352.58C1254.37 1444.9 1145.88 1508.51 1013.57 1508.51C881.268 1508.51 777.713 1444.9 777.713 1352.58C777.713 1260.26 881.268 1174.2 1013.57 1174.2C1145.88 1174.2 1254.37 1260.26 1254.37 1352.58Z" fill="black" />
+      <g class="drop-normal-eyes">
+        <ellipse cx="31.7628" cy="29.5617" rx="31.7628" ry="29.5617" transform="matrix(0.999829 0.0184621 -0.0213148 0.999773 949.146 1279.5)" fill="#FFEFB0" />
+        <g clip-path="url(#drop-eye-1)">
+          <g class="drop-pupil" style="--side:0">
+            <ellipse cx="22.44" cy="20.4928" rx="22.44" ry="20.4928" transform="matrix(0.999829 0.0184621 -0.0213148 0.999773 970.498 1275.01)" fill="black" />
+          </g>
+        </g>
+        <ellipse cx="31.7628" cy="29.5617" rx="31.7628" ry="29.5617" transform="matrix(0.999829 0.0184621 -0.0213148 0.999773 1034.08 1281.07)" fill="#FFEFB0" />
+        <g clip-path="url(#drop-eye-2)">
+          <g class="drop-pupil" style="--side:1">
+            <ellipse cx="22.44" cy="20.4928" rx="22.44" ry="20.4928" transform="matrix(0.999829 0.0184621 -0.0213148 0.999773 1051.13 1275.95)" fill="black" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g class="drop-full">
+      <rect x="685" y="972" width="736" height="553" fill="black" />
+      <use href="#drop-rings" />
+    </g>
+    <g class="drop drop-1">
+      <path d="M903.106 1115.76C903.106 1128.27 892.996 1138.41 880.525 1138.41C868.053 1138.41 857.943 1128.27 857.943 1115.76C857.943 1106.76 869.634 1085.46 876.192 1074.22C878.152 1070.86 882.897 1070.86 884.857 1074.22C891.415 1085.46 903.106 1106.76 903.106 1115.76Z" fill="black" />
+    </g>
+    <g class="drop drop-2">
+      <path d="M1182.41 1147.82C1182.41 1156.83 1175.13 1164.14 1166.13 1164.14C1157.14 1164.14 1149.86 1156.83 1149.86 1147.82C1149.86 1141.85 1157.01 1128.34 1161.84 1119.92C1163.77 1116.55 1168.5 1116.55 1170.43 1119.92C1175.26 1128.34 1182.41 1141.85 1182.41 1147.82Z" fill="black" />
+    </g>
+    <g class="drop drop-3">
+      <path d="M1057.53 1045.77C1057.53 1060.85 1045.31 1073.08 1030.23 1073.08C1015.14 1073.08 1002.92 1060.85 1002.92 1045.77C1002.92 1034.49 1018.18 1007.21 1025.88 994.149C1027.86 990.805 1032.59 990.805 1034.57 994.149C1042.27 1007.21 1057.53 1034.49 1057.53 1045.77Z" fill="black" />
+    </g>
+  </g>
+</svg>

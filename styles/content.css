@@ -1,0 +1,406 @@
+/* Цвета и размеры страницы. */
+:root {
+  --blue: #005cf9;
+  --cream: #ffefb0;
+}
+body { background: var(--blue); font-family: Arial, sans-serif; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Плакат и блоки */
+/* 1cqw = 1% ширины плаката */
+.poster { container-type: inline-size; position: relative; width: 100%; max-width: 1440px; margin: auto; aspect-ratio: 1440 / 3424; overflow: hidden; }
+.section { position: absolute; overflow: hidden; }
+.scene, .scene object {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.scene object { border: 0; }
+.layer { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+.item { position: absolute; }
+.item img { display: block; width: 100%; height: 100%; }
+
+/* Координаты сцен и SVG-слоёв в исходном макете для ноутбука. */
+.poster #logos { left: 1.389%; top: 0.584%; width: 97.292%; height: 3.884%; }
+.poster .logos-1 { left: -26.525%; top: 18.75%; width: 24.404%; height: 63.713%; }
+.poster .logos-2 { left: 0.633%; top: 18.75%; width: 24.404%; height: 63.713%; }
+.poster .logos-3 { left: 27.791%; top: 18.75%; width: 24.404%; height: 63.713%; }
+.poster .logos-4 { left: 54.949%; top: 18.75%; width: 24.404%; height: 63.713%; }
+.poster .logos-5 { left: 82.107%; top: 18.75%; width: 24.404%; height: 63.713%; }
+.poster .logos-6 { left: 109.265%; top: 18.75%; width: 24.404%; height: 63.713%; }
+.poster #logos { background-color: rgb(255, 239, 176); }
+.poster #long { left: 1.389%; top: 5.053%; width: 72.5%; height: 17.874%; }
+.poster #long { background-color: rgb(255, 239, 176); }
+.poster #boxes { left: 74.861%; top: 5.053%; width: 23.403%; height: 17.874%; }
+.poster #boxes { background-color: rgb(0, 0, 0); }
+.poster #eyes { left: 1.389%; top: 23.511%; width: 97.292%; height: 4.296%; }
+.poster #eyes { background-color: rgb(0, 0, 0); }
+.poster #portal-in { left: 1.389%; top: 28.388%; width: 21.597%; height: 16.151%; }
+.poster #portal-in { background-color: rgb(255, 239, 176); }
+.poster #portal-out { left: 24.375%; top: 28.388%; width: 21.806%; height: 16.151%; }
+.poster #portal-out { background-color: rgb(0, 92, 249); }
+.poster #drops { left: 47.569%; top: 28.388%; width: 51.111%; height: 16.151%; }
+.poster #drops { background-color: rgb(255, 239, 176); }
+.poster #slogan { left: 1.389%; top: 45.123%; width: 97.292%; height: 3.738%; }
+.poster #slogan { background-color: rgb(0, 0, 0); }
+.poster #feeding { left: 1.389%; top: 49.445%; width: 97.29200%; height: 11.916%; }
+.poster #crowd { left: 1.389%; top: 61.945%; width: 97.292%; height: 13.989%; }
+.poster #crowd { background-color: rgb(255, 239, 176); }
+.poster #home { left: 1.389%; top: 76.519%; width: 20.417%; height: 17.903%; }
+.poster .home-7 { left: 0.51%; top: 0.245%; width: 98.98%; height: 99.511%; }
+.poster .home-8 { left: 1.354%; top: 84.339%; width: 54.652%; height: 14.739%; }
+.poster .home-9 { left: 22.789%; top: 70.473%; width: 74.345%; height: 16.294%; }
+.poster .home-10 { left: 1.354%; top: 56.607%; width: 72.366%; height: 16.081%; }
+.poster .home-11 { left: 26.553%; top: 45.025%; width: 70.601%; height: 13.819%; }
+.poster .home-12 { left: 6.154%; top: 30.016%; width: 72.62%; height: 17.106%; }
+.poster .home-13 { left: 18.707%; top: 17.106%; width: 68.001%; height: 12.343%; }
+.poster .home-14 { left: 0.143%; top: 0.064%; width: 99.857%; height: 9.389%; }
+.poster .home-15 { left: 9.92%; top: 3.302%; width: 79.893%; height: 3.719%; }
+.poster #home { background-color: rgb(0, 0, 0); }
+.poster #question { left: 23.166%; top: 76.519%; width: 25.278%; height: 17.903%; }
+.poster .question-16 { left: 4.549%; top: -81.906%; width: 90.709%; height: 210.477%; }
+.poster .question-17 { left: 0.412%; top: 0.245%; width: 99.176%; height: 99.511%; }
+.poster #question { background-color: rgb(0, 92, 249); }
+.poster #peek { left: 49.861%; top: 76.519%; width: 48.819%; height: 17.903%; }
+.poster .peek-18 { left: -34.26%; top: 27.193%; width: 75.48%; height: 65.615%; }
+.poster .peek-19 { left: 39.386%; top: 62.142%; width: 43.301%; height: 65.615%; }
+.poster .peek-20 { left: 68.946%; top: 4.14%; width: 75.48%; height: 65.615%; }
+.poster .peek-21 { left: 12.603%; top: -56.922%; width: 90.522%; height: 86.562%; }
+.poster #peek { background-color: rgb(255, 239, 176); }
+.poster #credits { left: 1.389%; top: 95.006%; width: 97.292%; height: 4.41%; }
+.poster #credits { background-color: rgb(0, 0, 0); }
+
+/* Темп общих циклов. s — секунды. */
+:root {
+  --long-cycle: 9.3s;
+  --drop-cycle: 8.4s;
+  --menu-step: 2.4s; /* Время на один предмет. В меню 10 предметов. */
+  --menu-cycle: calc(10 * var(--menu-step));
+  --home-cycle: 8s;
+  --peek-cycle: 14s;
+}
+
+/* 1. Логотип. За один проход дорожка сдвигается на ширину одного повтора. */
+.logo-track { animation: logo-scroll 3.2s linear infinite; }
+.logo {
+  pointer-events: auto;
+  transition: filter .18s;
+}
+.logo:hover { filter: brightness(0); }
+@keyframes logo-scroll { to { transform: translateX(-26.422cqw); } }
+
+/* 2. Длинный Шмяк. Предметы и овалы сдвинуты друг относительно друга на треть цикла. */
+.long-fall, .swallow {
+  animation-duration: var(--long-cycle);
+  animation-delay: calc(var(--sequence) * var(--long-cycle) / 3);
+  animation-iteration-count: infinite;
+  opacity: 0;
+}
+.long-fall { color: var(--blue); animation-name: long-fall; animation-timing-function: linear; }
+.long-item-art { transform: scale(.60); }
+.swallow {
+  /* Центр овала задан в SVG. Координаты ниже идут от рта до края хвоста. */
+  transform-box: view-box;
+  transform-origin: 0 0;
+  animation-name: swallow, swallow-visibility;
+  animation-timing-function: linear;
+}
+@keyframes long-fall {
+  0%, 1% { opacity: 0; transform: translate(982px, 118px); }
+  2% { opacity: 1; }
+  6.8% {
+    opacity: 1;
+    transform: translate(982px, 577px);
+    animation-timing-function: ease-in;
+  }
+  8.6%, 100% { opacity: 0; transform: translate(982px, 614px) scale(.3); }
+}
+@keyframes swallow {
+  0%, 8.15% { transform: translate(982px, 630px); }
+  9.2% { transform: translate(982px, 694.1px); }
+  9.8% { transform: translate(970.2px, 730.5px); }
+  10.3% { transform: translate(938.3px, 751.7px); }
+  10.8% { transform: translate(900.1px, 748.6px); }
+  11.4% { transform: translate(872.1px, 722.4px); }
+  17.8% { transform: translate(860.5px, 255.8px); }
+  18.4% { transform: translate(833px, 229.3px); }
+  18.9% { transform: translate(794.9px, 228px); }
+  19.4% { transform: translate(765.7px, 252.6px); }
+  21.3% { transform: translate(759.1px, 388.1px); }
+  21.9% { transform: translate(743.2px, 422.5px); }
+  22.4% { transform: translate(707px, 433.7px); }
+  22.9% { transform: translate(674.6px, 414.1px); }
+  24.3% { transform: translate(666.3px, 318.3px); }
+  25.1% { transform: translate(652.9px, 262.3px); }
+  25.9% { transform: translate(606.8px, 228.3px); }
+  28.1% { transform: translate(451px, 225.1px); }
+  28.6% { transform: translate(417.6px, 242.7px); }
+  29.1% { transform: translate(411px, 279.9px); }
+  29.7% { transform: translate(436.2px, 307.9px); }
+  30.5% { transform: translate(494.2px, 312.5px); }
+  31.3% { transform: translate(540.8px, 345.1px); }
+  33.2% { transform: translate(560.9px, 478.3px); }
+  34% { transform: translate(603.9px, 516.2px); }
+  35% { transform: translate(681.3px, 521.6px); }
+  35.9% { transform: translate(737.1px, 535.3px); }
+  36.7% { transform: translate(770.8px, 581.7px); }
+  38% { transform: translate(771px, 678.7px); }
+  38.5% { transform: translate(748.6px, 709.9px); }
+  39.3% { transform: translate(692.9px, 719.4px); }
+  39.9% { transform: translate(661.6px, 697.2px); }
+  40.7% { transform: translate(648px, 641.3px); }
+  41.2% { transform: translate(624.6px, 611.1px); }
+  41.8% { transform: translate(587.1px, 603.8px); }
+  42.3% { transform: translate(554px, 623px); }
+  43.4% { transform: translate(531.4px, 696.1px); }
+  43.9% { transform: translate(500.6px, 719px); }
+  46.3% { transform: translate(325.3px, 721.9px); }
+  46.9% { transform: translate(288.6px, 712px); }
+  47.4% { transform: translate(273.5px, 677.5px); }
+  48% { transform: translate(292px, 644.7px); }
+  49% { transform: translate(368.7px, 637.5px); }
+  49.8% { transform: translate(424.7px, 624.6px); }
+  50.6% { transform: translate(459.2px, 578.8px); }
+  52.5% { transform: translate(462.6px, 442.5px); }
+  53.1% { transform: translate(446.6px, 408.5px); }
+  53.6% { transform: translate(409.7px, 401.1px); }
+  54.1% { transform: translate(381.7px, 426.4px); }
+  55.2% { transform: translate(378.9px, 504.1px); }
+  55.8% { transform: translate(364.2px, 539.3px); }
+  56.3% { transform: translate(329.7px, 555.4px); }
+  56.8% { transform: translate(293.3px, 544px); }
+  57.4% { transform: translate(274.1px, 511px); }
+  60.9% { transform: translate(272.4px, 257.4px); }
+  61.4% { transform: translate(248.2px, 228.5px); }
+  61.9% { transform: translate(210.7px, 230.7px); }
+  62.5% { transform: translate(190px, 262.1px); }
+  68.1% { transform: translate(189.3px, 672px); }
+  68.7% { transform: translate(172.3px, 706.2px); }
+  69.2% { transform: translate(137.3px, 721.8px); }
+  69.7% { transform: translate(100.4px, 711.5px); }
+  70.3% { transform: translate(78.6px, 680.1px); }
+  75.9% { transform: translate(75.4px, 270.5px); }
+  76.5% { transform: translate(55.3px, 237.8px); }
+  77%, 100% { transform: translate(19.2px, 225.1px); }
+}
+@keyframes swallow-visibility {
+  0%, 8.15%, 79%, 100% { opacity: 0; }
+  8.6%, 76% { opacity: 1; }
+}
+
+/* 3. Коробки. Сначала лёгкая встряска, затем Шмяк поднимается за передним клапаном. */
+.box { cursor: pointer; }
+.box-art { transform-origin: 1242px 500px; }
+.box-friend {
+  transform: translateY(93px);
+  transition: transform .24s ease-in;
+}
+.box:hover .box-art,
+.box:focus-visible .box-art { animation: shake .32s ease-in-out; }
+.box:hover .box-friend,
+.box:focus-visible .box-friend {
+  transform: translateY(0);
+  transition: transform .42s .30s cubic-bezier(.2,.8,.25,1.15);
+}
+@keyframes shake {
+  20%, 65% { transform: rotate(-4deg); }
+  40%, 83% { transform: rotate(4deg); }
+}
+
+/* 4. Зрачки ограничены контурами глаз. */
+.look-pupil { animation: glance 4.7s ease-in-out infinite; }
+.look-pupil.pupil-right { animation-delay: -.22s; }
+@keyframes glance {
+  0%, 100% { transform: translate(0, 0); }
+  17%, 29% { transform: translate(17px, -10px); }
+  44% { transform: translate(2px, -14px); }
+  57%, 69% { transform: translate(-17px, -6px); }
+  85% { transform: translate(-4px, 5px); }
+}
+
+/* 5. Предметы проходят через край отверстия. Форму обрезки задаёт SVG. */
+.portal-object { animation: portal-fall 7.8s var(--delay) linear infinite; }
+#portal-in .portal-object { color: var(--blue); }
+#portal-out .portal-object { color: var(--cream); animation-name: portal-spit; }
+@keyframes portal-fall {
+  from { transform: translate(var(--lane), -560px) rotate(0deg); }
+  to { transform: translate(var(--lane), 125px) rotate(var(--spin)); }
+}
+@keyframes portal-spit {
+  from { transform: translate(var(--lane), -125px) rotate(0deg); }
+  to { transform: translate(var(--lane), 575px) rotate(var(--spin)); }
+}
+
+/* 6. Капли. Первая падает слева, вторая справа, третья по центру. */
+.drop { opacity: 0; animation: var(--drop-motion) var(--drop-cycle) linear infinite; }
+.drop-1 { --drop-motion: drop-first; }
+.drop-2 { --drop-motion: drop-second; }
+.drop-3 { --drop-motion: drop-third; }
+.drop-friend {
+  transform-origin: 1014px 1508px;
+  animation: grow var(--drop-cycle) ease-in-out infinite;
+}
+.drop-pupil { animation: follow-drops var(--drop-cycle) ease-in-out infinite; }
+.drop-full { opacity: 0; animation: fill-panel var(--drop-cycle) ease-in-out infinite; }
+@keyframes drop-first {
+  0%, 3% { opacity: 0; transform: translateY(-151px); }
+  6% { opacity: 1; transform: translateY(-114px); }
+  19% { opacity: 1; transform: translateY(88px); }
+  20%, 100% { opacity: 0; }
+}
+@keyframes drop-second {
+  0%, 25% { opacity: 0; transform: translateY(-182px); }
+  28% { opacity: 1; transform: translateY(-142px); }
+  41% { opacity: 1; transform: translateY(31px); }
+  42%, 100% { opacity: 0; }
+}
+@keyframes drop-third {
+  0%, 47% { opacity: 0; transform: translateY(-110px); }
+  50% { opacity: 1; transform: translateY(-69px); }
+  62% { opacity: 1; transform: translateY(33px); }
+  63%, 100% { opacity: 0; }
+}
+@keyframes grow {
+  0%, 19%, 94%, 100% { transform: scale(1); }
+  23%, 41% { transform: scale(1.24); }
+  45%, 62% { transform: scale(1.42); }
+  69%, 81% { transform: scale(2.12); }
+}
+@keyframes follow-drops {
+  0%, 100% { transform: translate(0, 0); }
+  8%, 20% { transform: translate(-28px, -4px); }
+  30%, 42% { transform: translate(8px, -6px); }
+  52%, 70% { transform: translate(-9px, -14px); }
+  83% { transform: translate(-8px, 13px); }
+}
+@keyframes fill-panel {
+  0%, 66%, 86%, 100% { opacity: 0; }
+  70%, 81% { opacity: 1; }
+}
+
+/* 7. Слоган. Цвет меняется отдельно у каждого слова. */
+.slogan-track { animation: slogan-scroll 5.7s linear infinite; }
+.slogan-word { fill: var(--cream); transition: fill .16s; }
+.slogan-word:hover { fill: var(--blue); }
+@keyframes slogan-scroll { to { transform: translateX(-875.184px); } }
+
+/* 8. Меню и Шмяк. Один такт = 10% общей дорожки.
+   Отрицательные задержки расставляют предметы по уже идущему циклу.
+   Две копии предмета проходят одну траекторию. Каждая обрезана своим блоком. */
+.flight-item, .menu-item {
+  animation: item-slide var(--menu-cycle) calc((var(--order) - 10) * var(--menu-step)) linear infinite;
+  visibility: hidden;
+}
+.menu-item { color: var(--cream); }
+.flight-item { color: var(--blue); }
+.flight-item:hover { animation-play-state: paused; }
+.flight-item:hover .feed-item-art { animation: pulse .64s ease-in-out infinite alternate; }
+.feed-item-art { transform: scale(1.64); }
+.jaw {
+  transform-origin: 220px 1895px;
+  animation: chew var(--menu-step) ease-in-out infinite;
+}
+.jaw-upper { --bite-angle: 34deg; }
+.jaw-lower { --bite-angle: -34deg; }
+.mouth-seam {
+  transform-origin: 334px 1895px;
+  animation: seal-mouth var(--menu-step) ease-in-out infinite;
+}
+@keyframes seal-mouth {
+  0%, 66%, 89%, 100% { transform: scaleY(0); }
+  75%, 82% { transform: scaleY(1); }
+}
+@keyframes item-slide {
+  0%, 1.6% { visibility: visible; transform: translate(1238px, 1870px); }
+  2.45% { transform: translate(1050px, 1877px); }
+  6.3% { visibility: visible; transform: translate(283px, 1895px); }
+  7% { visibility: visible; transform: translate(216px, 1895px) scale(.48); }
+  7.001%, 91.6% { visibility: hidden; transform: translate(1525px, 1870px); }
+  91.601% { visibility: visible; transform: translate(1525px, 1870px); }
+  93.4%, 100% { visibility: visible; transform: translate(1238px, 1870px); }
+}
+@keyframes pulse { from { transform: scale(1.64); } to { transform: scale(1.86); } }
+@keyframes chew {
+  0%, 62%, 95%, 100% { transform: rotate(0); }
+  75%, 82% { transform: rotate(var(--bite-angle)); }
+}
+
+/* 9. У всех Шмяков чёрное тело. При наведении растёт только выбранный. */
+.crowd-body { fill: black; transition: fill .2s ease; }
+.crowd-friend {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  transition: transform .2s ease;
+}
+.crowd-friend:hover { transform: scale(1.16); }
+.crowd-center { transform: scale(.83, .86); }
+.crowd-center:hover { transform: scale(1); }
+.crowd-friend:hover .crowd-body { fill: var(--blue); }
+
+/* 10. Блоки падают снизу вверх по стопке. Потом вся стопка уходит за нижний край. */
+.home-block { animation: var(--fall) var(--home-cycle) cubic-bezier(.55,0,.9,.45) infinite; }
+.home-block-1 { --fall: home-first; }
+.home-block-2 { --fall: home-second; }
+.home-block-3 { --fall: home-third; }
+.home-block-4 { --fall: home-fourth; }
+.home-block-5 { --fall: home-fifth; }
+.home-block-6 { --fall: home-sixth; }
+.home-stack { animation: stack-fall var(--home-cycle) ease-in infinite; }
+@keyframes home-first  { 0%, 5%  { transform: translateY(calc(-43.056cqw * var(--motion-scale, 1))); } 14%, 100% { transform: translateY(0); } }
+@keyframes home-second { 0%, 14% { transform: translateY(calc(-43.056cqw * var(--motion-scale, 1))); } 23%, 100% { transform: translateY(0); } }
+@keyframes home-third  { 0%, 23% { transform: translateY(calc(-43.056cqw * var(--motion-scale, 1))); } 32%, 100% { transform: translateY(0); } }
+@keyframes home-fourth { 0%, 32% { transform: translateY(calc(-43.056cqw * var(--motion-scale, 1))); } 41%, 100% { transform: translateY(0); } }
+@keyframes home-fifth  { 0%, 41% { transform: translateY(calc(-43.056cqw * var(--motion-scale, 1))); } 50%, 100% { transform: translateY(0); } }
+@keyframes home-sixth  { 0%, 50% { transform: translateY(calc(-43.056cqw * var(--motion-scale, 1))); } 59%, 100% { transform: translateY(0); } }
+@keyframes stack-fall {
+  0%, 79% { transform: translateY(0); }
+  93%, 100% { transform: translateY(calc(44.444cqw * var(--motion-scale, 1))); }
+}
+
+/* 11. Повтор из двух строк: жёлтая и чёрная. */
+.question-track { animation: question-scroll 3.3s linear infinite; }
+@keyframes question-scroll { to { transform: translateY(calc(18.238cqw * var(--motion-scale, 1))); } }
+
+/* 12. Один за другим: слева, снизу, справа, сверху. Затем все вместе.
+   Проценты задают вход, остановку и уход каждого героя. */
+.peek-left, .peek-bottom, .peek-right, .peek-top {
+  animation: var(--peek-motion) var(--peek-cycle) cubic-bezier(.45, 0, .30, 1) infinite;
+}
+.peek-left { --peek-motion: peek-left; --hidden: translateX(calc(-21.875cqw * var(--motion-scale, 1))); }
+.peek-bottom { --peek-motion: peek-bottom; --hidden: translateY(calc(18.750cqw * var(--motion-scale, 1))); }
+.peek-right { --peek-motion: peek-right; --hidden: translateX(calc(20.139cqw * var(--motion-scale, 1))); }
+.peek-top { --peek-motion: peek-top; --hidden: translateY(calc(-15.278cqw * var(--motion-scale, 1))); }
+@keyframes peek-left {
+  0%, 3%, 20%, 73%, 96%, 100% { transform: var(--hidden); }
+  8.5%, 14.5%, 79.5%, 89.5% { transform: translate(0); }
+}
+@keyframes peek-bottom {
+  0%, 20%, 37%, 73%, 96%, 100% { transform: var(--hidden); }
+  25.5%, 31.5%, 79.5%, 89.5% { transform: translate(0); }
+}
+@keyframes peek-right {
+  0%, 37%, 54%, 73%, 96%, 100% { transform: var(--hidden); }
+  42.5%, 48.5%, 79.5%, 89.5% { transform: translate(0); }
+}
+@keyframes peek-top {
+  0%, 54%, 71% { transform: var(--hidden); }
+  59.5%, 65.5% { transform: translate(0); }
+  /* В общей сцене верхний Шмяк смещён от правого. */
+  73%, 96%, 100% { transform: translate(calc(-5.556cqw * var(--motion-scale, 1)), calc(-15.278cqw * var(--motion-scale, 1))); }
+  79.5%, 89.5% { transform: translate(calc(-5.556cqw * var(--motion-scale, 1)), calc(-2.431cqw * var(--motion-scale, 1))); }
+}
+
+/* 13. Подписи меняют цвет при наведении. */
+.credit { transition: fill .18s ease; }
+.credit:hover { fill: var(--blue); }
+
+/* Шрифт для SVG-сцен, которые открываются отдельными файлами. */
+.svg-scene { font-family: Arial, sans-serif; }
