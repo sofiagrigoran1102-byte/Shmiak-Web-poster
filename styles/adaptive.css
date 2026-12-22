@@ -1,44 +1,267 @@
 /* Планшет */
 @media (max-width: 1279px) {
-  .poster { aspect-ratio: 1194 / 2839.07; }
-  .poster #logos { left: 1.38861%; top: 0.58399%; width: 97.29146%; height: 3.88434%; }
-  .poster #long { left: 1.38861%; top: 5.05257%; width: 72.50000%; height: 17.87381%; }
-  .poster #boxes { left: 74.86114%; top: 5.05257%; width: 23.40276%; height: 17.87381%; }
-  .poster #eyes { left: 1.38861%; top: 23.51048%; width: 97.29146%; height: 4.29630%; }
-  .poster #portal-in { left: 1.38861%; top: 28.38782%; width: 21.59724%; height: 16.15068%; }
-  .poster #portal-out { left: 24.37513%; top: 28.38782%; width: 21.80553%; height: 16.15068%; }
-  .poster #drops { left: 47.56943%; top: 28.38782%; width: 51.11114%; height: 16.15068%; }
-  .poster #slogan { left: 1.38861%; top: 45.12252%; width: 97.29146%; height: 3.73830%; }
-  .poster #feeding { left: 1.38861%; top: 49.4451%; width: 97.29188%; height: 11.9159%; }
-  .poster #crowd { left: 1.38861%; top: 61.94493%; width: 97.29146%; height: 13.98948%; }
-  .poster #home { left: 1.38861%; top: 76.51872%; width: 20.41667%; height: 17.90301%; }
-  .poster #question { left: 23.16566%; top: 76.51872%; width: 25.27781%; height: 17.90301%; }
-  .poster #peek { left: 49.86097%; top: 76.51872%; width: 48.81943%; height: 17.90301%; }
-  .poster #credits { left: 1.38861%; top: 95.00576%; width: 97.29146%; height: 4.41004%; }
+  .poster {
+    --poster-proportion: calc(2839.07 / 1194);
+    aspect-ratio: 1194 / 2839.07;
+  }
+
+  .logos-row {
+    margin-top: calc(0.58399cqw * var(--poster-proportion));
+  }
+
+  .poster #logos {
+    width: 97.29146%;
+    height: calc(3.88434cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .intro-row {
+    margin-top: calc(0.58424cqw * var(--poster-proportion));
+    row-gap: 0;
+  }
+
+  .poster #long {
+    width: 72.5%;
+    height: calc(17.87381cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .poster #boxes {
+    width: 23.40276%;
+    height: calc(17.87381cqw * var(--poster-proportion));
+    margin-left: 0.97253%;
+  }
+
+  .eyes-row {
+    margin-top: calc(0.5841cqw * var(--poster-proportion));
+  }
+
+  .poster #eyes {
+    width: 97.29146%;
+    height: calc(4.2963cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .portals-row {
+    margin-top: calc(0.58104cqw * var(--poster-proportion));
+    row-gap: 0;
+  }
+
+  .poster #portal-in {
+    width: 21.59724%;
+    height: calc(16.15068cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .poster #portal-out {
+    width: 21.80553%;
+    height: calc(16.15068cqw * var(--poster-proportion));
+    margin-left: 1.38928%;
+    top: 0;
+  }
+
+  .poster #drops {
+    width: 51.11114%;
+    height: calc(16.15068cqw * var(--poster-proportion));
+    margin-left: 1.38877%;
+  }
+
+  .slogan-row {
+    margin-top: calc(0.58402cqw * var(--poster-proportion));
+  }
+
+  .poster #slogan {
+    width: 97.29146%;
+    height: calc(3.7383cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .feeding-row {
+    margin-top: calc(0.58428cqw * var(--poster-proportion));
+  }
+
+  .poster #feeding {
+    width: 97.29188%;
+    height: calc(11.9159cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .crowd-row {
+    margin-top: calc(0.58393cqw * var(--poster-proportion));
+  }
+
+  .poster #crowd {
+    width: 97.29146%;
+    height: calc(13.98948cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .bottom-row {
+    margin-top: calc(0.58431cqw * var(--poster-proportion));
+    row-gap: 0;
+  }
+
+  .poster #home {
+    width: 20.41667%;
+    height: calc(17.90301cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
+
+  .poster #question {
+    width: 25.27781%;
+    height: calc(17.90301cqw * var(--poster-proportion));
+    margin-left: 1.36038%;
+  }
+
+  .poster #peek {
+    width: 48.81943%;
+    height: calc(17.90301cqw * var(--poster-proportion));
+    margin-left: 1.4175%;
+  }
+
+  .credits-row {
+    margin-top: calc(0.58403cqw * var(--poster-proportion));
+  }
+
+  .poster #credits {
+    width: 97.29146%;
+    height: calc(4.41004cqw * var(--poster-proportion));
+    margin-left: 1.38861%;
+  }
 }
 
 /* Телефон */
 @media (max-width: 650px) {
-  .poster { aspect-ratio: 393 / 2125; }
-  .poster #logos { left: 2.04555%; top: 0.37831%; width: 96.13639%; height: 1.89144%; }
-  .poster #long { left: 2.04555%; top: 2.64805%; width: 96.13639%; height: 10.42249%; }
-  .poster #boxes { left: 2.04555%; top: 13.45026%; width: 96.13639%; height: 5.33807%; }
-  .poster #eyes { left: 2.04555%; top: 19.16664%; width: 96.13639%; height: 1.84941%; }
-  .poster #portal-in { left: 2.04555%; top: 21.35953%; width: 46.82163%; height: 15.39736%; }
-  .poster #portal-out { left: 50.91247%; top: 21.36019%; width: 47.26921%; height: 15.39595%; }
-  .poster #drops { left: 2.04555%; top: 37.13520%; width: 96.13639%; height: 13.35882%; }
-  .poster #slogan { left: 2.04555%; top: 50.85882%; width: 96.13639%; height: 2.26974%; }
-  .poster #feeding { left: 1.81807%; top: 53.4932%; width: 96.36387%; height: 5.16913%; }
-  .poster #crowd { left: 1.81807%; top: 58.92894%; width: 96.13639%; height: 6.07882%; }
-  .poster #home { left: 1.81807%; top: 65.38635%; width: 41.71323%; height: 16.08494%; }
-  .poster #question { left: 46.30941%; top: 65.38635%; width: 51.64478%; height: 16.08494%; }
-  .poster #peek { left: 1.81807%; top: 81.85412%; width: 96.13639%; height: 15.46781%; }
-  .poster #credits { left: 1.81807%; top: 97.70024%; width: 96.13639%; height: 1.91628%; }
+  .poster {
+    --poster-proportion: calc(2125 / 393);
+    aspect-ratio: 393 / 2125;
+  }
 
-  /* Учитывание высоты и ширины увеличившихся панелей. */
+  .logos-row {
+    margin-top: calc(0.37831cqw * var(--poster-proportion));
+  }
+
+  .poster #logos {
+    width: 96.13639%;
+    height: calc(1.89144cqw * var(--poster-proportion));
+    margin-left: 2.04555%;
+  }
+
+  .intro-row {
+    margin-top: calc(0.3783cqw * var(--poster-proportion));
+    row-gap: calc(0.37972cqw * var(--poster-proportion));
+  }
+
+  .poster #long {
+    width: 96.13639%;
+    height: calc(10.42249cqw * var(--poster-proportion));
+    margin-left: 2.04555%;
+  }
+
+  .poster #boxes {
+    width: 96.13639%;
+    height: calc(5.33807cqw * var(--poster-proportion));
+    margin-left: 2.04555%;
+  }
+
+  .eyes-row {
+    margin-top: calc(0.37831cqw * var(--poster-proportion));
+  }
+
+  .poster #eyes {
+    width: 96.13639%;
+    height: calc(1.84941cqw * var(--poster-proportion));
+    margin-left: 2.04555%;
+  }
+
+  .portals-row {
+    margin-top: calc(0.34348cqw * var(--poster-proportion));
+    row-gap: calc(0.37831cqw * var(--poster-proportion));
+  }
+
+  .poster #portal-in {
+    width: 46.82163%;
+    height: calc(15.39736cqw * var(--poster-proportion));
+    margin-left: 2.04555%;
+  }
+
+  .poster #portal-out {
+    width: 47.26921%;
+    height: calc(15.39595cqw * var(--poster-proportion));
+    margin-left: 2.04529%;
+    top: calc(0.00066cqw * var(--poster-proportion));
+  }
+
+  .poster #drops {
+    width: 96.13639%;
+    height: calc(13.35882cqw * var(--poster-proportion));
+    margin-left: 2.04555%;
+  }
+
+  .slogan-row {
+    margin-top: calc(0.3648cqw * var(--poster-proportion));
+  }
+
+  .poster #slogan {
+    width: 96.13639%;
+    height: calc(2.26974cqw * var(--poster-proportion));
+    margin-left: 2.04555%;
+  }
+
+  .feeding-row {
+    margin-top: calc(0.36464cqw * var(--poster-proportion));
+  }
+
+  .poster #feeding {
+    width: 96.36387%;
+    height: calc(5.16913cqw * var(--poster-proportion));
+    margin-left: 1.81807%;
+  }
+
+  .crowd-row {
+    margin-top: calc(0.26661cqw * var(--poster-proportion));
+  }
+
+  .poster #crowd {
+    width: 96.13639%;
+    height: calc(6.07882cqw * var(--poster-proportion));
+    margin-left: 1.81807%;
+  }
+
+  .bottom-row {
+    margin-top: calc(0.37859cqw * var(--poster-proportion));
+    row-gap: calc(0.38283cqw * var(--poster-proportion));
+  }
+
+  .poster #home {
+    width: 41.71323%;
+    height: calc(16.08494cqw * var(--poster-proportion));
+    margin-left: 1.81807%;
+  }
+
+  .poster #question {
+    width: 51.64478%;
+    height: calc(16.08494cqw * var(--poster-proportion));
+    margin-left: 2.77811%;
+  }
+
+  .poster #peek {
+    width: 96.13639%;
+    height: calc(15.46781cqw * var(--poster-proportion));
+    margin-left: 1.81807%;
+  }
+
+  .credits-row {
+    margin-top: calc(0.37831cqw * var(--poster-proportion));
+  }
+
+  .poster #credits {
+    width: 96.13639%;
+    height: calc(1.91628cqw * var(--poster-proportion));
+    margin-left: 1.81807%;
+  }
+
   .poster #home { --motion-scale: 2.043; }
   .poster #question { --motion-scale: 2.043; }
   .poster #peek { --motion-scale: 1.969; }
 }
-
-

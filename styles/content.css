@@ -17,6 +17,9 @@ body { background: var(--blue); font-family: Arial, sans-serif; }
 /* Плакат и блоки */
 
 .poster { 
+  --poster-proportion: calc(3424 / 1440);
+  display: flex;
+  flex-direction: column;
   container-type: inline-size; 
   position: relative; 
   width: 100%; 
@@ -25,7 +28,19 @@ body { background: var(--blue); font-family: Arial, sans-serif; }
   aspect-ratio: 1440 / 3424; 
   overflow: hidden; }
 
-.section { position: absolute; overflow: hidden; }
+/* Панели идут рядами сверху вниз. Слои внутри сцен сохраняют свои координаты. */
+.poster-row {
+  display: flex;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  align-content: flex-start;
+}
+
+.section {
+  position: relative;
+  flex-shrink: 0;
+  overflow: hidden;
+}
 .scene, .scene object {
   display: block;
   width: 100%;
@@ -36,8 +51,133 @@ body { background: var(--blue); font-family: Arial, sans-serif; }
 .item { position: absolute; }
 .item img { display: block; width: 100%; height: 100%; }
 
+/* Размеры и отступы рядов и панелей */
+.logos-row {
+  margin-top: calc(0.584cqw * var(--poster-proportion));
+}
+
+.poster #logos {
+  width: 97.292%;
+  height: calc(3.884cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.intro-row {
+  margin-top: calc(0.585cqw * var(--poster-proportion));
+  row-gap: 0;
+}
+
+.poster #long {
+  width: 72.5%;
+  height: calc(17.874cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.poster #boxes {
+  width: 23.403%;
+  height: calc(17.874cqw * var(--poster-proportion));
+  margin-left: 0.972%;
+}
+
+.eyes-row {
+  margin-top: calc(0.584cqw * var(--poster-proportion));
+}
+
+.poster #eyes {
+  width: 97.292%;
+  height: calc(4.296cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.portals-row {
+  margin-top: calc(0.581cqw * var(--poster-proportion));
+  row-gap: 0;
+}
+
+.poster #portal-in {
+  width: 21.597%;
+  height: calc(16.151cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.poster #portal-out {
+  width: 21.806%;
+  height: calc(16.151cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+  top: 0;
+}
+
+.poster #drops {
+  width: 51.111%;
+  height: calc(16.151cqw * var(--poster-proportion));
+  margin-left: 1.388%;
+}
+
+.slogan-row {
+  margin-top: calc(0.584cqw * var(--poster-proportion));
+}
+
+.poster #slogan {
+  width: 97.292%;
+  height: calc(3.738cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.feeding-row {
+  margin-top: calc(0.584cqw * var(--poster-proportion));
+}
+
+.poster #feeding {
+  width: 97.292%;
+  height: calc(11.916cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.crowd-row {
+  margin-top: calc(0.584cqw * var(--poster-proportion));
+}
+
+.poster #crowd {
+  width: 97.292%;
+  height: calc(13.989cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.bottom-row {
+  margin-top: calc(0.585cqw * var(--poster-proportion));
+  row-gap: 0;
+}
+
+.poster #home {
+  width: 20.417%;
+  height: calc(17.903cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
+.poster #question {
+  width: 25.278%;
+  height: calc(17.903cqw * var(--poster-proportion));
+  margin-left: 1.36%;
+}
+
+.poster #peek {
+  width: 48.819%;
+  height: calc(17.903cqw * var(--poster-proportion));
+  margin-left: 1.417%;
+}
+
+.credits-row {
+  margin-top: calc(0.584cqw * var(--poster-proportion));
+}
+
+.poster #credits {
+  width: 97.292%;
+  height: calc(4.41cqw * var(--poster-proportion));
+  margin-left: 1.389%;
+}
+
 /* Координаты SVG-слоёв */
-.poster #logos { left: 1.389%; top: 0.584%; width: 97.292%; height: 3.884%; }
+
 .poster .logos-1 { left: -26.525%; top: 18.75%; width: 24.404%; height: 63.713%; }
 .poster .logos-2 { left: 0.633%; top: 18.75%; width: 24.404%; height: 63.713%; }
 .poster .logos-3 { left: 27.791%; top: 18.75%; width: 24.404%; height: 63.713%; }
@@ -46,36 +186,24 @@ body { background: var(--blue); font-family: Arial, sans-serif; }
 .poster .logos-6 { left: 109.265%; top: 18.75%; width: 24.404%; height: 63.713%; }
 .poster #logos { background-color: rgb(255, 239, 176); }
 
-.poster #long { left: 1.389%; top: 5.053%; width: 72.5%; height: 17.874%; }
 .poster #long { background-color: rgb(255, 239, 176); }
 
-.poster #boxes { left: 74.861%; top: 5.053%; width: 23.403%; height: 17.874%; }
 .poster #boxes { background-color: rgb(0, 0, 0); }
 
-.poster #eyes { left: 1.389%; top: 23.511%; width: 97.292%; height: 4.296%; }
 .poster #eyes { background-color: rgb(0, 0, 0); }
 
-.poster #portal-in { left: 1.389%; top: 28.388%; width: 21.597%; height: 16.151%; }
 .poster #portal-in { background-color: rgb(255, 239, 176); }
-.poster #portal-out { left: 24.375%; top: 28.388%; width: 21.806%; height: 16.151%; }
+
 .poster #portal-out { background-color: rgb(0, 92, 249); }
 
-.poster #drops { left: 47.569%; top: 28.388%; width: 51.111%; height: 16.151%; }
 .poster #drops { background-color: rgb(255, 239, 176); }
-.poster #slogan { left: 1.389%; top: 45.123%; width: 97.292%; height: 3.738%; }
+
 
 .poster #slogan { background-color: rgb(0, 0, 0); }
 
-.poster #feeding { left: 1.389%; top: 49.445%; width: 97.29200%; height: 11.916%; }
 
-.poster #crowd { left: 1.389%; top: 61.945%; width: 97.292%; height: 13.989%; }
 .poster #crowd { background-color: rgb(255, 239, 176); }
 
-.poster #home { 
-  left: 1.389%; 
-  top: 76.519%; 
-  width: 20.417%; 
-  height: 17.903%; }
 
 .poster .home-7 { 
   left: 0.51%; 
@@ -124,19 +252,16 @@ body { background: var(--blue); font-family: Arial, sans-serif; }
 .poster .home-15 { left: 9.92%; top: 3.302%; width: 79.893%; height: 3.719%; }
 .poster #home { background-color: rgb(0, 0, 0); }
 
-.poster #question { left: 23.166%; top: 76.519%; width: 25.278%; height: 17.903%; }
 .poster .question-16 { left: 4.549%; top: -81.906%; width: 90.709%; height: 210.477%; }
 .poster .question-17 { left: 0.412%; top: 0.245%; width: 99.176%; height: 99.511%; }
 .poster #question { background-color: rgb(0, 92, 249); }
 
-.poster #peek { left: 49.861%; top: 76.519%; width: 48.819%; height: 17.903%; }
 .poster .peek-18 { left: -34.26%; top: 27.193%; width: 75.48%; height: 65.615%; }
 .poster .peek-19 { left: 39.386%; top: 62.142%; width: 43.301%; height: 65.615%; }
 .poster .peek-20 { left: 68.946%; top: 4.14%; width: 75.48%; height: 65.615%; }
 .poster .peek-21 { left: 12.603%; top: -56.922%; width: 90.522%; height: 86.562%; }
 .poster #peek { background-color: rgb(255, 239, 176); }
 
-.poster #credits { left: 1.389%; top: 95.006%; width: 97.292%; height: 4.41%; }
 .poster #credits { background-color: rgb(0, 0, 0); }
 
 /* Темп общих циклов */
