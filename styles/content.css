@@ -471,3 +471,25 @@ body { background: var(--blue); font-family: Arial, sans-serif; }
 
 /* Шрифт для SVG-сцен, которые открываются отдельными файлами */
 .svg-scene { font-family: Arial, sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+  .poster *,
+  .svg-scene * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .peek-top,
+  .svg-scene .long-fall,
+  .svg-scene .swallow,
+  .svg-scene .drop,
+  .svg-scene .drop-full,
+  .svg-scene .portal-object {
+    display: none;
+  }
+
+  .svg-scene .menu-item:first-child {
+    visibility: visible;
+    transform: translate(1238px, 1870px);
+  }
+}

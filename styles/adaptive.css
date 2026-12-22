@@ -1,4 +1,4 @@
-/* Планшет. Расстановка панелей из iPad Pro 11.svg. */
+/* Планшет */
 @media (max-width: 1279px) {
   .poster { aspect-ratio: 1194 / 2839.07; }
   .poster #logos { left: 1.38861%; top: 0.58399%; width: 97.29146%; height: 3.88434%; }
@@ -17,7 +17,7 @@
   .poster #credits { left: 1.38861%; top: 95.00576%; width: 97.29146%; height: 4.41004%; }
 }
 
-/* Телефон. Коробки в ряд, капли и выглядывающие Шмяки — на всю ширину. */
+/* Телефон */
 @media (max-width: 650px) {
   .poster { aspect-ratio: 393 / 2125; }
   .poster #logos { left: 2.04555%; top: 0.37831%; width: 96.13639%; height: 1.89144%; }
@@ -35,13 +35,13 @@
   .poster #peek { left: 1.81807%; top: 81.85412%; width: 96.13639%; height: 15.46781%; }
   .poster #credits { left: 1.81807%; top: 97.70024%; width: 96.13639%; height: 1.91628%; }
 
-  /* Учитываем высоту и ширину увеличившихся панелей. */
+  /* Учитывание высоты и ширины увеличившихся панелей. */
   .poster #home { --motion-scale: 2.043; }
   .poster #question { --motion-scale: 2.043; }
   .poster #peek { --motion-scale: 1.969; }
 }
 
-/* Системная настройка «Уменьшить движение» для страницы и отдельных SVG. */
+
 @media (prefers-reduced-motion: reduce) {
   .poster *,
   .svg-scene * {
