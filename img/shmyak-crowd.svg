@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../styles/content.css"?>
+<?xml-stylesheet type="text/css" href="../styles/animation.css"?>
 <?xml-stylesheet type="text/css" href="../styles/adaptive.css"?>
 <svg class="svg-scene" xmlns="http://www.w3.org/2000/svg" fill="none" role="group" aria-label="Наведите на Шмяка, чтобы он вырос и стал синим" viewBox="20 2121 1401 479">
   <defs>

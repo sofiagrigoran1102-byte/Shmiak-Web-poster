@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../styles/content.css"?>
+<?xml-stylesheet type="text/css" href="../styles/animation.css"?>
 <?xml-stylesheet type="text/css" href="../styles/adaptive.css"?>
 <svg class="svg-scene" xmlns="http://www.w3.org/2000/svg" fill="none" role="group" aria-label="Четыре пары глаз смотрят друг на друга" viewBox="20 805 1401 147.10498046875">
   <defs>

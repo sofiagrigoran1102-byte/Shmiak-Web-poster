@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../styles/content.css"?>
+<?xml-stylesheet type="text/css" href="../styles/animation.css"?>
 <?xml-stylesheet type="text/css" href="../styles/adaptive.css"?>
 <svg class="svg-scene" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="1078 173 337 612" preserveAspectRatio="xMinYMin meet" role="group" aria-label="Наведите на коробку, чтобы появился Шмяк">
   <defs>
