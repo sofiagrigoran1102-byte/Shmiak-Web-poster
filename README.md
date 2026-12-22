@@ -12,7 +12,7 @@
 
 ## Скриншот
 
-![Веб-плакат «Шмяк»](images/screenshot.png)
+![Веб-плакат «Шмяк»](img/screenshot.png)
 
 ## Автор
 
