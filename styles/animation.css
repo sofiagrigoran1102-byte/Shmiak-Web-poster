@@ -116,7 +116,14 @@
 }
 
 /* 3. Коробки. Сначала лёгкая встряска, затем вылазит Шмяк */
-.box { cursor: pointer; }
+.box {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.box:focus:not(:focus-visible) {
+  outline: none;
+}
 .box-art { transform-origin: 1242px 500px; }
 .box-friend {
   transform: translateY(93px);
